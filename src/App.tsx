@@ -19,6 +19,12 @@ function App() {
       email: "rahul@gmail.com",
       course: "React",
     },
+     {
+      id: 1,
+      name: "John",
+      email: "John@gmail.com",
+      course: "React",
+    },
     {
       id: 2,
       name: "Priya Patil",
